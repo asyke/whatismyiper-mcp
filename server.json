@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.whatismyiper/ip-lookup",
+  "title": "WhatIsMyIPer IP lookup",
+  "description": "IP geolocation, ASN, VPN/Tor/Private Relay checks, DNS, reverse DNS and WHOIS (RDAP) lookups.",
+  "version": "1.1.1",
+  "websiteUrl": "https://whatismyiper.com/api#mcp",
+  "icons": [
+    {
+      "src": "https://whatismyiper.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://whatismyiper.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://whatismyiper.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Bearer <key> with a free key from https://whatismyiper.com/api (50,000 requests a month). Without it, calls share the anonymous 60 a minute limit.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
