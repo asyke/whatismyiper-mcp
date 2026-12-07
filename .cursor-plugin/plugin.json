@@ -1,0 +1,16 @@
+{
+  "name": "whatismyiper",
+  "displayName": "WhatIsMyIPer IP lookup",
+  "version": "1.1.1",
+  "description": "IP geolocation, ASN, VPN/Tor/Private Relay checks, DNS, reverse DNS and WHOIS (RDAP) lookups through the hosted WhatIsMyIPer MCP server. No API key needed.",
+  "author": {
+    "name": "WhatIsMyIPer",
+    "email": "support@whatismyiper.com",
+    "url": "https://whatismyiper.com"
+  },
+  "homepage": "https://whatismyiper.com/api#mcp",
+  "license": "MIT",
+  "keywords": ["ip", "geolocation", "asn", "vpn", "tor", "dns", "whois", "rdap", "networking", "security"],
+  "logo": "https://whatismyiper.com/icon-512.png",
+  "mcpServers": ".mcp.json"
+}
